@@ -1,0 +1,2 @@
+# Booking-Appointment-with-Pediatrician-web-app-using-react-
+Child care is a web application for booking appointment with pediatrician , the client which is the parent of the child may register and then login to see list of Doctors with their info and the parent may search for the doctor's name or title, and after that to book an appointment with the doctor and may also edit the info for his children 
